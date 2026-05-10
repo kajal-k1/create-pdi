@@ -1,0 +1,247 @@
+/* =========================
+   NAVBAR
+========================= */
+.navbar{
+  width:100%;
+  height:68px;
+
+  padding:0 22px;
+
+  background: #243673;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+/* =========================
+   LEFT SECTION
+========================= */
+.navbar-left{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+/* MENU BUTTON */
+.menu-btn{
+  width:38px;
+  height:38px;
+
+  border:none;
+  border-radius:10px;
+
+  background:transparent;
+  color:#fff;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:22px;
+  cursor:pointer;
+}
+
+/* LOGO */
+.logo{
+  width:58px;
+  height:42px;
+  object-fit:contain;
+}
+
+/* TITLE */
+.title-section{
+  display:flex;
+  align-items:center;
+}
+
+.title-section h1{
+  margin:0;
+
+  color:#fff;
+
+  font-size:18px;
+  font-weight:700;
+  line-height:24px;
+
+  font-family:"Manrope", sans-serif;
+  letter-spacing:-0.2px;
+}
+
+/* =========================
+   RIGHT SECTION
+========================= */
+.navbar-right{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+/* =========================
+   NOTIFICATION BUTTON
+========================= */
+.notification-btn{
+  position:relative;
+
+  width:42px;
+  height:42px;
+
+  border:none;
+  border-radius:12px;
+
+  background:#f6c90e;
+  color:#111827;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* RED DOT */
+.notification-badge{
+  position:absolute;
+
+  top:6px;
+  right:7px;
+
+  width:8px;
+  height:8px;
+
+  border-radius:50%;
+
+  background:#ff2d2d;
+
+  font-size:0;
+}
+
+/* =========================
+   PROFILE
+========================= */
+/* PROFILE WRAPPER */
+.profile-wrapper{
+  position: relative;
+overflow: visible;
+ margin-right:25px;
+  display: flex;
+  align-items: center;
+}
+
+/* PROFILE BUTTON */
+.profile-btn{
+  border: none;
+  background: transparent;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0;
+
+  cursor: pointer;
+}
+
+/* PROFILE IMAGE */
+/* PROFILE IMAGE */
+.profile-btn img{
+  width:42px;
+  height:42px;
+
+  min-width:42px;
+  min-height:42px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+  object-position:center;
+
+  display:block;
+
+  overflow:hidden;
+
+  border:2px solid rgba(255,255,255,0.35);
+
+  background:#fff;
+}
+
+/* USER INFO HIDE */
+.user-info{
+  display:none;
+}
+
+/* DROPDOWN ICON */
+.dropdown-icon{
+  display:none;
+}
+
+/* =========================
+   DROPDOWN MENU
+========================= */
+.profile-dropdown{
+  position:absolute;
+
+  top:58px;
+  right:0;
+
+  width:180px;
+
+  background:#fff;
+
+  border-radius:14px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.12);
+
+  overflow:hidden;
+
+  z-index:999;
+}
+
+.profile-dropdown button{
+  width:100%;
+
+  border:none;
+  background:#fff;
+
+  padding:14px 16px;
+
+  text-align:left;
+
+  font-size:14px;
+  font-weight:500;
+
+  color:#374151;
+
+  cursor:pointer;
+
+  transition:0.2s;
+}
+
+.profile-dropdown button:hover{
+  background:#f3f4f6;
+}
+
+/* LOGOUT */
+.logout-btn{
+  color:#ef4444 !important;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width:768px){
+
+  .navbar{
+    padding:0 14px;
+  }
+
+  .title-section h1{
+    font-size:16px;
+  }
+
+  .logo{
+    width:48px;
+  }
+}

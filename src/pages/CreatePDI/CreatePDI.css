@@ -1,0 +1,425 @@
+.pdi-page {
+  padding: 20px;
+  background: #f8f9fc;
+  min-height: 100vh;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb {
+  font-size: 14px;
+  color: #667085;
+  margin-bottom: 14px;
+}
+
+/* =========================
+   TITLE ROW
+========================= */
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.title-row h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.back-icon {
+  cursor: pointer;
+  font-size: 24px;
+  color: #111827;
+}
+
+/* =========================
+   FORM BOX
+========================= */
+
+.form-box {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* =========================
+   LABEL
+========================= */
+
+.form-box label {
+  display: block;
+  margin-bottom: 10px;
+  margin-top: 20px;
+
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* =========================
+   COMMON SELECT STYLE
+========================= */
+
+.input,
+.assignee-input {
+  width: 100%;
+  height: 58px;
+box-sizing: border-box;   /* ✅ ADD THIS */
+
+  border: 2px solid #d0d5dd;
+  border-radius: 40px;
+
+  background-color: #fff;
+
+  padding: 0 55px 0 22px;
+
+  font-size: 16px;
+  font-weight: 500;
+  color: #667085;
+
+  outline: none;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg fill='%23667085' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 20px;
+}
+
+/* HOVER */
+
+.input:hover,
+.assignee-input:hover {
+  border-color: #3148d8;
+}
+
+/* FOCUS */
+
+.input:focus,
+.assignee-input:focus {
+  border-color: #3148d8;
+  box-shadow: 0 0 0 4px rgba(49,72,216,0.08);
+}
+
+/* =========================
+   SELECT WRAPPER
+========================= */
+
+.select-wrapper,
+.assignee-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* =========================
+   ASSIGNEE LIST
+========================= */
+
+.assignee-list {
+  margin-top: 16px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background: #fff;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.assignee-card {
+  min-height: 110px;
+
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #edf0f5;
+
+  transition: 0.2s ease;
+}
+
+.assignee-card:last-child {
+  border-bottom: none;
+}
+
+.assignee-card.active {
+  background: #eef4ff;
+}
+
+.assignee-card:hover {
+  background: #f8fbff;
+}
+
+/* =========================
+   LEFT
+========================= */
+
+.assignee-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* =========================
+   AVATAR
+========================= */
+
+.avatar-circle {
+  width: 44px;
+  height: 44px;
+
+  border-radius: 50%;
+
+  background: #dfe6ff;
+  color: #3047b5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+
+/* =========================
+   INFO
+========================= */
+
+.assignee-info h4 {
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.assignee-info p {
+  margin-top: 6px;
+
+  color: #667085;
+
+  font-size: 15px;
+}
+
+/* =========================
+   BADGE
+========================= */
+
+.available-badge {
+  padding: 10px 20px;
+
+  border-radius: 999px;
+
+  border: 2px solid #198754;
+
+  color: #198754;
+  background: #eaf8f0;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-wrapper {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 40px;
+}
+
+.btn {
+  width: 180px;
+  height: 52px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #3f4fe0;
+  color: #fff;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: #3242d1;
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+  .pdi-page {
+    padding: 16px;
+  }
+
+  .title-row h1 {
+    font-size: 24px;
+  }
+
+  .input,
+  .assignee-input {
+    height: 52px;
+
+    font-size: 15px;
+
+    padding: 0 50px 0 18px;
+
+    background-size: 18px;
+  }
+
+  .assignee-card {
+    padding: 16px;
+    min-height: auto;
+  }
+
+  .avatar-circle {
+    width: 52px;
+    height: 52px;
+
+    font-size: 20px;
+  }
+
+  .assignee-info h4 {
+    font-size: 16px;
+  }
+
+  .assignee-info p {
+    font-size: 14px;
+  }
+
+  .available-badge {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  .btn {
+    width: 100%;
+    height: 50px;
+
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .pdi-page {
+    padding: 12px;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+  }
+
+  .title-row {
+    align-items: flex-start;
+  }
+
+  .title-row h1 {
+    font-size: 20px;
+  }
+
+  .input,
+  .assignee-input {
+    height: 48px;
+
+    border-radius: 16px;
+
+    font-size: 14px;
+
+    padding: 0 45px 0 16px;
+
+    background-position: right 14px center;
+    background-size: 16px;
+  }
+
+  .assignee-card {
+    padding: 14px;
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .assignee-left {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .avatar-circle {
+    width: 44px;
+    height: 44px;
+
+    font-size: 18px;
+  }
+
+  .assignee-info h4 {
+    font-size: 14px;
+  }
+
+  .assignee-info p {
+    font-size: 12px;
+    margin-top: 4px;
+
+    word-break: break-word;
+  }
+
+  .available-badge {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .btn {
+    width: 100%;
+
+    height: 48px;
+
+    font-size: 15px;
+
+    border-radius: 12px;
+  }
+}

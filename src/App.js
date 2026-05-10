@@ -1,23 +1,97 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import {
+  Routes,
+  Route,
+  Navigate,
+} from "react-router-dom";
+
+import Navbar from "./components/Navbar/Navbar";
+import Sidebar from "./components/Sidebar/Sidebar";
+
+import CreatePDI from "./pages/CreatePDI/CreatePDI";
+import PDIList from "./pages/PDIList/PDIList";
+import ReassignPDI from "./pages/ReassignPDI/ReassignPDI";
 
 function App() {
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+
+    <div
+      style={{
+        height: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        overflow: "hidden",
+      }}
+    >
+
+      {/* Navbar */}
+      <Navbar />
+
+      {/* Main Layout */}
+      <div
+        style={{
+          display: "flex",
+          flex: 1,
+          overflow: "hidden",
+        }}
+      >
+
+        {/* Sidebar */}
+        <Sidebar />
+
+        {/* Page Content */}
+        <div
+          style={{
+            flex: 1,
+            background: "#f5f6f8",
+            overflowY: "auto",
+            padding: "0",
+          }}
         >
-          Learn React
-        </a>
-      </header>
+
+          <Routes>
+
+            {/* Default Route */}
+            <Route
+              path="/"
+              element={
+                <Navigate to="/create-pdi" />
+              }
+            />
+
+            {/* Create PDI Page */}
+            <Route
+              path="/create-pdi"
+              element={<CreatePDI />}
+            />
+
+            {/* PDI List Page */}
+            <Route
+              path="/pdi-list"
+              element={<PDIList />}
+            />
+
+            {/* Reassign PDI Page */}
+            <Route
+              path="/reassign-pdi"
+              element={<ReassignPDI />}
+            />
+
+            {/* Fallback Route */}
+            <Route
+              path="*"
+              element={
+                <Navigate to="/create-pdi" />
+              }
+            />
+
+          </Routes>
+
+        </div>
+
+      </div>
+
     </div>
   );
 }
